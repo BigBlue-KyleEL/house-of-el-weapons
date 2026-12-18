@@ -53,3 +53,19 @@ a.float:hover .lbl b,a.float:focus-visible .lbl b{color:var(--a)}
   .sky{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-template-areas:"bub scy" "anc anc" "lee sta";row-gap:6px}
   .float.big .bob{width:min(70%,260px)}.float .lbl b{font-size:20px}.float.later .tag{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.float .bob,.float .shadow{animation:none}.float .spin{transition:none}}
+
+/* the notes box on each weapon page (sends to the Google Form) */
+.note{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--a);border-radius:8px;padding:16px;margin-bottom:56px}
+.note textarea{display:block;width:100%;min-height:150px;resize:vertical;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;font:inherit;line-height:1.5;outline:none;transition:border-color .2s,box-shadow .2s}
+.note textarea::placeholder{color:var(--mute);opacity:.8}
+.note textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px color-mix(in srgb,var(--a) 25%,transparent)}
+.note .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.note .from{color:var(--mute);font-size:15px}.note .from b{color:var(--ink)}
+.note .send{font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:700;font-size:20px;color:#0b1d2e;background:var(--a);border:0;border-radius:6px;
+  padding:8px 26px;cursor:pointer;transition:filter .2s,transform .1s,opacity .2s}
+.note .send:hover:not(:disabled){filter:brightness(1.12)}.note .send:active:not(:disabled){transform:translateY(1px)}
+.note .send:disabled{opacity:.4;cursor:default}
+.note .msg{margin:10px 0 0;font-size:15px;min-height:1px}.note .msg:empty{margin:0}
+.note .msg.ok{color:var(--a)}.note .msg.err{color:#ff8a7a}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

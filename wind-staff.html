@@ -7,13 +7,5 @@
 <h3>What it does</h3><ul class="moves"><li><b>Gusts</b><span>the tap: wind that hurts enemies and heals friends</span></li><li><b>Breeze</b><span>holding: healing friends in front of you</span></li><li><b>Clearing Wind</b><span>button 7: cleansing and healing</span></li><li><b>Whirl</b><span>button 8: spinning enemies in place</span></li><li><b>Pinwheel Post</b><span>button 9: the healing pinwheel</span></li><li><b>Wind Gauge &amp; Eye of the Storm</b><span>the bar and the tornado</span></li></ul>
 <h3>What would you like changed?</h3>
 <p class="tips">Say which move, what you did, what happened, and what you'd like instead. A photo or video helps too (send it in the chat).</p>
-<div id="form" data-weapon="Wind Healing Staff"></div>
-<script src="form-config.js?v=2"></script>
-<script>
-(function(){
-  var box=document.getElementById("form"),c=window.HEL_FORM||{},weapon=box.dataset.weapon;
-  if(!c.FORM){box.className="soon";box.textContent="The feedback form is coming soon. Until then, tell Kyle directly.";return;}
-  var url=c.FORM+"?embedded=true&usp=pp_url"+(c.WEAPON_ENTRY?"&"+c.WEAPON_ENTRY+"="+encodeURIComponent(weapon):"");
-  box.className="form";var f=document.createElement("iframe");f.src=url;f.title="Feedback for "+weapon;f.loading="lazy";box.appendChild(f);
-})();
-</script></main><footer>House of EL · for the family</footer></body></html>
+<div id="form" data-weapon="Wind Healing Staff" data-owner="KyutiCorgi"></div>
+<script src="form-config.js?v=3"></script><script src="feedback.js?v=3"></script></main><footer>House of EL · for the family</footer></body></html>
