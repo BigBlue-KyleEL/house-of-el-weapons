@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunset Bubbler - House of EL feedback</title><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><div class="w top"><a href="index.html">&larr; All weapons</a></div>
+<main class="w" style="--a:#e8954a"><section class="hero"><div class="pic"><img class="px" src="img/sunset-bubbler.png" alt=""></div>
+<div><h1>Sunset Bubbler</h1><div class="o">Narashi's weapon</div><div class="line">Bubbles that never run dry.</div></div></section>
+<h3>What it does</h3><ul class="moves"><li><b>Bubble Stream</b><span>the tap: bubbles that soap what they hit</span></li><li><b>Big Bubble</b><span>the floating bubble you feed until it turns gold</span></li><li><b>Bubble Rain</b><span>the gold bubble&#x27;s burst</span></li><li><b>Bubble Shield</b><span>the bubble around a friend</span></li><li><b>Bubble Lift</b><span>the lift up into the air</span></li><li><b>Bubble Carry</b><span>carrying animals and trapping enemies</span></li><li><b>Exhale</b><span>the planted burst</span></li></ul>
+<h3>What would you like changed?</h3>
+<p class="tips">Say which move, what you did, what happened, and what you'd like instead. A photo or video helps too (send it in the chat).</p>
+<div id="form" data-weapon="Sunset Bubbler"></div>
+<script src="form-config.js"></script>
+<script>
+(function(){
+  var box=document.getElementById("form"),c=window.HEL_FORM||{},weapon=box.dataset.weapon;
+  if(!c.FORM){box.className="soon";box.textContent="The feedback form is coming soon. Until then, tell Kyle directly.";return;}
+  var url=c.FORM+"?embedded=true&usp=pp_url"+(c.WEAPON_ENTRY?"&"+c.WEAPON_ENTRY+"="+encodeURIComponent(weapon):"");
+  box.className="form";var f=document.createElement("iframe");f.src=url;f.title="Feedback for "+weapon;f.loading="lazy";box.appendChild(f);
+})();
+</script></main><footer>House of EL · for the family</footer></body></html>

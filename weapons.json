@@ -1,0 +1,188 @@
+[
+ {
+  "slug": "eclipse-scythe",
+  "name": "Eclipse Scythe",
+  "owner": "miriyoku",
+  "img": "eclipse-scythe.png",
+  "accent": "#8b5cc6",
+  "line": "Darkness that shelters.",
+  "moves": [
+   [
+    "Reaping Arc",
+    "the two-hit slash combo"
+   ],
+   [
+    "Umbra & Eclipse Form",
+    "the bar that fills and turns the scythe Eclipse"
+   ],
+   [
+    "Pact",
+    "sharing protection with an ally"
+   ],
+   [
+    "Veil Step",
+    "the dash"
+   ],
+   [
+    "Reaper's Hook",
+    "the chain that pulls"
+   ],
+   [
+    "Cleaving Crescent",
+    "the thrown wave"
+   ],
+   [
+    "Twin Rifts",
+    "the two portals"
+   ]
+  ]
+ },
+ {
+  "slug": "sunset-bubbler",
+  "name": "Sunset Bubbler",
+  "owner": "Narashi",
+  "img": "sunset-bubbler.png",
+  "accent": "#e8954a",
+  "line": "Bubbles that never run dry.",
+  "moves": [
+   [
+    "Bubble Stream",
+    "the tap: bubbles that soap what they hit"
+   ],
+   [
+    "Big Bubble",
+    "the floating bubble you feed until it turns gold"
+   ],
+   [
+    "Bubble Rain",
+    "the gold bubble's burst"
+   ],
+   [
+    "Bubble Shield",
+    "the bubble around a friend"
+   ],
+   [
+    "Bubble Lift",
+    "the lift up into the air"
+   ],
+   [
+    "Bubble Carry",
+    "carrying animals and trapping enemies"
+   ],
+   [
+    "Exhale",
+    "the planted burst"
+   ]
+  ]
+ },
+ {
+  "slug": "ducky-leek",
+  "name": "Leek",
+  "owner": "ducky",
+  "img": "ducky-leek.png",
+  "accent": "#39c5bb",
+  "line": "Note by note.",
+  "moves": [
+   [
+    "Note Bullets",
+    "the notes you shoot"
+   ],
+   [
+    "Aura Mode",
+    "the glowing teal mode"
+   ],
+   [
+    "All Might Chop",
+    "the giant leek slam"
+   ],
+   [
+    "Sonic Speed",
+    "building speed by jumping"
+   ],
+   [
+    "Encore",
+    "39 notes in a row"
+   ],
+   [
+    "Leek Pearl",
+    "throwing the leek like an Ender Pearl"
+   ],
+   [
+    "Return to 39",
+    "the comeback when you're about to fall"
+   ]
+  ]
+ },
+ {
+  "slug": "hadal-knell",
+  "name": "Hadal Knell",
+  "owner": "BigBlue",
+  "img": "hadal-knell.png",
+  "accent": "#4696dc",
+  "line": "The funeral bell of the deepest sea.",
+  "moves": [
+   [
+    "Throw & Pull",
+    "throwing the anchor and pulling it back"
+   ],
+   [
+    "Heavy Bash",
+    "left click with the anchor in hand"
+   ],
+   [
+    "Wrecking Swing & the great throw",
+    "left click with it out, held to fly"
+   ],
+   [
+    "Breakwater",
+    "the sea dome"
+   ],
+   [
+    "Ship's Bell",
+    "calling every enemy to you"
+   ],
+   [
+    "Kraken's Maw",
+    "the whirlpool"
+   ],
+   [
+    "Holding the chain",
+    "friends riding along"
+   ]
+  ]
+ },
+ {
+  "slug": "wind-staff",
+  "name": "Wind Healing Staff",
+  "owner": "KyutiCorgi",
+  "img": "wind-staff.png",
+  "accent": "#6ed6ce",
+  "line": "A steady breeze. (The look is still a placeholder.)",
+  "moves": [
+   [
+    "Gusts",
+    "the tap: wind that hurts enemies and heals friends"
+   ],
+   [
+    "Breeze",
+    "holding: healing friends in front of you"
+   ],
+   [
+    "Clearing Wind",
+    "button 7: cleansing and healing"
+   ],
+   [
+    "Whirl",
+    "button 8: spinning enemies in place"
+   ],
+   [
+    "Pinwheel Post",
+    "button 9: the healing pinwheel"
+   ],
+   [
+    "Wind Gauge & Eye of the Storm",
+    "the bar and the tornado"
+   ]
+  ]
+ }
+]
