@@ -33,6 +33,7 @@ body.home{overflow-x:clip}
 .float .bob{position:relative;display:block;width:min(100%,250px);aspect-ratio:1;animation:bob var(--d) ease-in-out var(--dl) infinite}
 .float.big .bob{width:min(100%,320px)}
 .float .glow{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a) 34%,transparent),transparent 68%);transition:opacity .4s,inset .4s;opacity:.7}
+.float .model3d{position:absolute;inset:0}.float.is3d img.spin{display:none}
 .float .spin{position:relative;display:block;width:100%;height:100%;object-fit:contain;transition:scale .45s cubic-bezier(.2,.8,.3,1.2);filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
 .float .shadow{display:block;width:44%;height:10px;margin-top:-6px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);animation:shade var(--d) ease-in-out var(--dl) infinite}
 .float .lbl{display:flex;flex-direction:column;align-items:center;margin-top:8px;text-align:center}
@@ -44,7 +45,7 @@ a.float:hover .lbl b,a.float:focus-visible .lbl b{color:var(--a)}
 .float.later{cursor:default}
 .float.later .spin{filter:grayscale(1) brightness(.55)}.float.later .glow{opacity:.18;filter:grayscale(1)}
 .float.later .lbl{opacity:.55}
-.float.later .tag{position:absolute;left:50%;top:50%;translate:-50% -50%;white-space:nowrap;font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:700;font-size:22px;
+.float.later .tag{position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;white-space:nowrap;font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:700;font-size:22px;
   padding:6px 14px;border-radius:6px;background:rgba(11,29,46,.82);border:1px solid var(--line);color:var(--ink)}
 @keyframes bob{0%,100%{translate:0 -9px}50%{translate:0 9px}}
 @keyframes shade{0%,100%{scale:.78;opacity:.6}50%{scale:1;opacity:1}}

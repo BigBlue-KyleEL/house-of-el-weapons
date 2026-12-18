@@ -4,46 +4,10 @@
 <body class="home"><header class="w intro"><h1>House of EL</h1>
 <p>Each of these weapons was made for one of us. Pick yours to see what it does and tell us what you'd like changed: how it looks, how it feels, what's too strong or too weak, anything. Every note gets read.</p></header>
 <main class="w"><nav class="sky" aria-label="Weapons">
-<a class="float" href="sunset-bubbler.html" style="--a:#e8954a;--d:6.2s;--dl:-1.1s;grid-area:bub"><span class="bob"><span class="glow"></span><img class="px spin" src="img/sunset-bubbler.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Sunset Bubbler</b><i>Narashi</i></span></a>
-<a class="float" href="eclipse-scythe.html" style="--a:#8b5cc6;--d:7s;--dl:-3.4s;grid-area:scy"><span class="bob"><span class="glow"></span><img class="px spin" src="img/eclipse-scythe.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Eclipse Scythe</b><i>miriyoku</i></span></a>
-<a class="float big" href="hadal-knell.html" style="--a:#4696dc;--d:7.6s;--dl:-0.3s;grid-area:anc"><span class="bob"><span class="glow"></span><img class="px spin" src="img/hadal-knell.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Hadal Knell</b><i>BigBlue</i></span></a>
-<a class="float" href="ducky-leek.html" style="--a:#39c5bb;--d:5.8s;--dl:-2.5s;grid-area:lee"><span class="bob"><span class="glow"></span><img class="px spin" src="img/ducky-leek.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Leek</b><i>ducky</i></span></a>
+<a class="float" href="sunset-bubbler.html" data-model="sunset-bubbler" style="--a:#e8954a;--d:6.2s;--dl:-1.1s;grid-area:bub"><span class="bob"><span class="glow"></span><img class="px spin" src="img/sunset-bubbler.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Sunset Bubbler</b><i>Narashi</i></span></a>
+<a class="float" href="eclipse-scythe.html" data-model="eclipse-scythe" style="--a:#8b5cc6;--d:7s;--dl:-3.4s;grid-area:scy"><span class="bob"><span class="glow"></span><img class="px spin" src="img/eclipse-scythe.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Eclipse Scythe</b><i>miriyoku</i></span></a>
+<a class="float big" href="hadal-knell.html" data-model="hadal-knell" style="--a:#4696dc;--d:7.6s;--dl:-0.3s;grid-area:anc"><span class="bob"><span class="glow"></span><img class="px spin" src="img/hadal-knell.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Hadal Knell</b><i>BigBlue</i></span></a>
+<a class="float" href="ducky-leek.html" data-model="ducky-leek" style="--a:#39c5bb;--d:5.8s;--dl:-2.5s;grid-area:lee"><span class="bob"><span class="glow"></span><img class="px spin" src="img/ducky-leek.png" alt=""></span><span class="shadow"></span><span class="lbl"><b>Leek</b><i>ducky</i></span></a>
 <div class="float later" style="--a:#6ed6ce;--d:6.6s;--dl:-4.2s;grid-area:sta"><span class="bob"><span class="glow"></span><img class="px spin" src="img/wind-staff.png" alt=""><span class="tag">Coming Soon</span></span><span class="shadow"></span><span class="lbl"><b>Wind Healing Staff</b><i>KyutiCorgi</i></span></div>
 </nav></main><footer>House of EL · for the family</footer>
-<script>
-// Hovered weapons grow (CSS) and slowly turn; when the mouse leaves they ease back upright.
-(function(){
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var items = [].map.call(document.querySelectorAll("a.float"), function(a){
-    var s = {el: a.querySelector(".spin"), on: false, ang: 0, vel: 0};
-    function on(){ s.on = true; } function off(){ s.on = false; }
-    a.addEventListener("pointerenter", on); a.addEventListener("pointerleave", off);
-    a.addEventListener("focus", on); a.addEventListener("blur", off);
-    return s;
-  });
-  var last = performance.now();
-  function tick(now){
-    var dt = Math.min(0.05, (now - last) / 1000); last = now;
-    function settle(a){                                         // ease an angle back the shortest way to 0
-      var back = ((a % 360) + 540) % 360 - 180;
-      back += (0 - back) * Math.min(1, dt * 3);
-      return Math.abs(back) < 0.05 ? 0 : back;
-    }
-    items.forEach(function(s){
-      if (s.on) {
-        s.vel += (40 - s.vel) * Math.min(1, dt * 2.5); s.ang += s.vel * dt;   // flat spin
-        s.vel3 = (s.vel3 || 0) + (70 - (s.vel3 || 0)) * Math.min(1, dt * 2.5); // turning in depth, like a dropped item
-        s.ang3 = (s.ang3 || 0) + s.vel3 * dt;
-      } else {
-        s.vel = 0; s.vel3 = 0;
-        if (s.ang) s.ang = settle(s.ang);
-        if (s.ang3) s.ang3 = settle(s.ang3);
-      }
-      s.el.style.rotate = s.ang.toFixed(2) + "deg";
-      s.el.style.transform = "perspective(700px) rotateY(" + (s.ang3 || 0).toFixed(2) + "deg)";
-    });
-    requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-})();
-</script></body></html>
+<script type="module" src="weapon3d.js"></script></body></html>
