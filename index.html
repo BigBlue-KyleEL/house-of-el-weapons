@@ -24,15 +24,23 @@
   var last = performance.now();
   function tick(now){
     var dt = Math.min(0.05, (now - last) / 1000); last = now;
+    function settle(a){                                         // ease an angle back the shortest way to 0
+      var back = ((a % 360) + 540) % 360 - 180;
+      back += (0 - back) * Math.min(1, dt * 3);
+      return Math.abs(back) < 0.05 ? 0 : back;
+    }
     items.forEach(function(s){
-      if (s.on) { s.vel += (40 - s.vel) * Math.min(1, dt * 2.5); s.ang += s.vel * dt; }
-      else if (s.ang !== 0 || s.vel !== 0) {
-        s.vel = 0;
-        var back = ((s.ang % 360) + 540) % 360 - 180;          // shortest way back to upright
-        back += (0 - back) * Math.min(1, dt * 3);
-        s.ang = Math.abs(back) < 0.05 ? 0 : back;
+      if (s.on) {
+        s.vel += (40 - s.vel) * Math.min(1, dt * 2.5); s.ang += s.vel * dt;   // flat spin
+        s.vel3 = (s.vel3 || 0) + (70 - (s.vel3 || 0)) * Math.min(1, dt * 2.5); // turning in depth, like a dropped item
+        s.ang3 = (s.ang3 || 0) + s.vel3 * dt;
+      } else {
+        s.vel = 0; s.vel3 = 0;
+        if (s.ang) s.ang = settle(s.ang);
+        if (s.ang3) s.ang3 = settle(s.ang3);
       }
       s.el.style.rotate = s.ang.toFixed(2) + "deg";
+      s.el.style.transform = "perspective(700px) rotateY(" + (s.ang3 || 0).toFixed(2) + "deg)";
     });
     requestAnimationFrame(tick);
   }
