@@ -24,4 +24,31 @@ ul.moves li{background:var(--card);border:1px solid var(--line);border-left:3px 
 .soon{background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:22px;margin-bottom:56px;color:var(--mute)}
 footer{color:var(--mute);font-size:14px;text-align:center;padding:0 0 30px}
 @media(max-width:640px){.hero{grid-template-columns:1fr}.hero .pic{max-width:260px;margin:0 auto}}
-@media(prefers-reduced-motion:reduce){.card{transition:none}}
+/* landing page: floating weapons */
+body.home{overflow-x:clip}
+.intro{text-align:center;padding:46px 18px 8px}.intro h1{font-size:clamp(40px,7vw,72px)}.intro p{margin:14px auto 0}
+.sky{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,auto));
+  grid-template-areas:"bub . scy" "bub anc scy" ". anc ." "lee anc sta" "lee . sta";column-gap:10px;padding:10px 0 60px}
+.float{position:relative;display:flex;flex-direction:column;align-items:center;text-decoration:none;padding:6px;outline:none;-webkit-tap-highlight-color:transparent}
+.float .bob{position:relative;display:block;width:min(100%,250px);aspect-ratio:1;animation:bob var(--d) ease-in-out var(--dl) infinite}
+.float.big .bob{width:min(100%,320px)}
+.float .glow{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a) 34%,transparent),transparent 68%);transition:opacity .4s,inset .4s;opacity:.7}
+.float .spin{position:relative;display:block;width:100%;height:100%;object-fit:contain;transition:scale .45s cubic-bezier(.2,.8,.3,1.2);filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.float .shadow{display:block;width:44%;height:10px;margin-top:-6px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);animation:shade var(--d) ease-in-out var(--dl) infinite}
+.float .lbl{display:flex;flex-direction:column;align-items:center;margin-top:8px;text-align:center}
+.float .lbl b{font-family:"Pixelify Sans",system-ui,sans-serif;font-size:24px;line-height:1.1;transition:color .3s}
+.float .lbl i{font-style:normal;color:var(--mute);font-size:15px}
+a.float:hover .spin,a.float:focus-visible .spin{scale:1.14}
+a.float:hover .glow,a.float:focus-visible .glow{opacity:1;inset:0}
+a.float:hover .lbl b,a.float:focus-visible .lbl b{color:var(--a)}
+.float.later{cursor:default}
+.float.later .spin{filter:grayscale(1) brightness(.55)}.float.later .glow{opacity:.18;filter:grayscale(1)}
+.float.later .lbl{opacity:.55}
+.float.later .tag{position:absolute;left:50%;top:50%;translate:-50% -50%;white-space:nowrap;font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:700;font-size:22px;
+  padding:6px 14px;border-radius:6px;background:rgba(11,29,46,.82);border:1px solid var(--line);color:var(--ink)}
+@keyframes bob{0%,100%{translate:0 -9px}50%{translate:0 9px}}
+@keyframes shade{0%,100%{scale:.78;opacity:.6}50%{scale:1;opacity:1}}
+@media(max-width:640px){
+  .sky{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-template-areas:"bub scy" "anc anc" "lee sta";row-gap:6px}
+  .float.big .bob{width:min(70%,260px)}.float .lbl b{font-size:20px}.float.later .tag{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.float .bob,.float .shadow{animation:none}.float .spin{transition:none}}
