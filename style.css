@@ -69,3 +69,9 @@ a.float:hover .lbl b,a.float:focus-visible .lbl b{color:var(--a)}
 .note .msg{margin:10px 0 0;font-size:15px;min-height:1px}.note .msg:empty{margin:0}
 .note .msg.ok{color:var(--a)}.note .msg.err{color:#ff8a7a}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* team role badge */
+.badge{display:inline-block;font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.2;color:var(--ink);
+  background:color-mix(in srgb,var(--a) 24%,var(--card));border:1px solid var(--a);border-radius:5px;padding:3px 10px;white-space:nowrap}
+.float .lbl .badge{margin-top:7px}
+.role{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:16px}

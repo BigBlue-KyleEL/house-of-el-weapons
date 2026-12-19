@@ -39,7 +39,9 @@
     "Exhale",
     "the planted scythe that bursts when Eclipse Form ends"
    ]
-  ]
+  ],
+  "role": "Protector",
+  "roleLine": "Shields the team and takes hits for them."
  },
  {
   "slug": "sunset-bubbler",
@@ -73,7 +75,9 @@
     "Bubble Carry",
     "carrying animals and trapping enemies"
    ]
-  ]
+  ],
+  "role": "Lead Damage",
+  "roleLine": "Hits the hardest, and makes everyone else hit harder too."
  },
  {
   "slug": "ducky-leek",
@@ -111,7 +115,9 @@
     "Return to 39",
     "the comeback when you're about to fall"
    ]
-  ]
+  ],
+  "role": "Skirmisher",
+  "roleLine": "Fast in, fast out, with big risky bursts."
  },
  {
   "slug": "hadal-knell",
@@ -145,7 +151,9 @@
     "Holding the chain",
     "friends riding along"
    ]
-  ]
+  ],
+  "role": "Controller & Tank",
+  "roleLine": "Pins enemies down and keeps them off the team."
  },
  {
   "slug": "wind-staff",
@@ -179,6 +187,8 @@
     "Wind Gauge & Eye of the Storm",
     "the bar and the tornado"
    ]
-  ]
+  ],
+  "role": "Healer",
+  "roleLine": "Keeps everyone healthy and clears bad effects."
  }
 ]
