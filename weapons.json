@@ -13,7 +13,7 @@
    ],
    [
     "Umbra & Eclipse Form",
-    "the bar that fills and turns the scythe Eclipse"
+    "the bar that fills and turns the scythe Eclipse, with souls rising around you"
    ],
    [
     "Pact",
@@ -21,7 +21,7 @@
    ],
    [
     "Veil Step",
-    "the dash"
+    "double tap a direction to dash that way"
    ],
    [
     "Reaper's Hook",
@@ -34,6 +34,10 @@
    [
     "Twin Rifts",
     "the two portals"
+   ],
+   [
+    "Exhale",
+    "the planted scythe that bursts when Eclipse Form ends"
    ]
   ]
  },
@@ -63,15 +67,11 @@
    ],
    [
     "Bubble Lift",
-    "the lift up into the air"
+    "the wide lift that carries everyone in it up"
    ],
    [
     "Bubble Carry",
     "carrying animals and trapping enemies"
-   ],
-   [
-    "Exhale",
-    "the planted burst"
    ]
   ]
  },
@@ -123,7 +123,7 @@
   "moves": [
    [
     "Throw & Pull",
-    "throwing the anchor and pulling it back"
+    "throwing the anchor and pulling it back; the chain holds the mobs it catches"
    ],
    [
     "Heavy Bash",
@@ -134,16 +134,12 @@
     "left click with it out, held to fly"
    ],
    [
-    "Breakwater",
-    "the sea dome"
-   ],
-   [
     "Ship's Bell",
-    "calling every enemy to you"
+    "F: a ghost bell that calls enemies to the anchor, locks the chained ones in place and protects friends close by"
    ],
    [
     "Kraken's Maw",
-    "the whirlpool"
+    "sneak + F: the whirlpool, with tentacles that slam in at the end"
    ],
    [
     "Holding the chain",
