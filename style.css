@@ -70,6 +70,13 @@ a.float:hover .lbl b,a.float:focus-visible .lbl b{color:var(--a)}
 .note .msg.ok{color:var(--a)}.note .msg.err{color:#ff8a7a}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+/* answered feedback under the notes box (thread.js) */
+.thread{margin:-26px 0 56px}
+.talk{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--a);border-radius:6px;padding:16px 18px;margin-top:12px}
+.talk p{margin:0;overflow-wrap:anywhere}
+.talk .answer{margin:14px 0 0 clamp(22px,8vw,72px);color:#a6abb0;font-style:italic}
+.talk .sign{display:block;margin-top:4px;color:#e0957a}
+
 /* team role badge */
 .badge{display:inline-block;font-family:"Pixelify Sans",system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.2;color:var(--ink);
   background:color-mix(in srgb,var(--a) 24%,var(--card));border:1px solid var(--a);border-radius:5px;padding:3px 10px;white-space:nowrap}
